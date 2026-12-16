@@ -1,16 +1,17 @@
-## Hi there 👋
+# Rafiq Hamsyari bin Mohd Azhar
 
-<!--
-**rafiqhamsyari/rafiqhamsyari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Bachelor of Computer Science (Honours) student at IIUM, specialising in Data Science and Computational Intelligence. I am looking for a 6-month data analytics or data science internship in 2027.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- SQL (intermediate), Excel, Power BI
+- Streamlit, Git, GitHub, Jupyter Notebook
+
+## Projects
+
+- [AI-Based Anomaly Detection in Oil & Gas Sensor Data](https://github.com/rafiqhamsyari/industrial-sensor-anomaly-detection): Final Year Project. Isolation Forest, K-Means and a Streamlit dashboard on the AI4I 2020 dataset (FYP 1). Comparison of five supervised and four label-free models, class-imbalance strategies, and a test on real Petrobras 3W oil wells that the models had not seen (FYP 2).
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/rafiq-hamsyari-303a51290/
