@@ -11,6 +11,7 @@ Final-year Bachelor of Computer Science (Honours) student at IIUM, specialising 
 ## Projects
 
 - [AI-Based Anomaly Detection in Oil & Gas Sensor Data](https://github.com/rafiqhamsyari/industrial-sensor-anomaly-detection): Final Year Project. Isolation Forest, K-Means and a Streamlit dashboard on the AI4I 2020 dataset (FYP 1). Comparison of five supervised and four label-free models, class-imbalance strategies, and a test on real Petrobras 3W oil wells that the models had not seen (FYP 2).
+- [Dropout Detective](https://github.com/rafiqhamsyari/dropout-detective): Personal project. Early-warning study on 3,630 students from a public UCI dataset, comparing logistic regression, random forest and gradient boosting at enrolment, after semester 1 and after semester 2.
 
 ## Contact
 
